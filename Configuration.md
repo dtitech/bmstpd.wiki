@@ -1,6 +1,3 @@
-Configuration
-====================
-
 Main BMSTP daemon configuration is currently done though arguments.
 Daemon is under normal circumstances started by /sbin/bridge-stp script, and it's configuration is located in /etc/default/bmstpd.
 Bridges and their Ports can have permanent configuration in /etc/mstpd in form of file tree structure.
